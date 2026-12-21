@@ -1,0 +1,17 @@
+/* SENET on iPhone / iPad */
+.web .side [data-nav="downloads"], .web #cDl { display: none !important; }
+.web .and-bar { padding-top: env(safe-area-inset-top); height: calc(60px + env(safe-area-inset-top)); }
+.web main, .web #main { padding-bottom: env(safe-area-inset-bottom); }
+.web .catlist { padding-bottom: calc(16px + env(safe-area-inset-bottom)); }
+@media (orientation: landscape) {
+  .web.phone .side { padding-top: calc(6px + env(safe-area-inset-top)); padding-inline-start: env(safe-area-inset-right); width: calc(72px + env(safe-area-inset-right)); }
+  .web.phone main, .web.phone #main { padding-inline-end: env(safe-area-inset-left); }
+}
+.web input, .web textarea, .web select { font-size: 16px !important; }   /* iOS zooms into smaller fields */
+.web { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; }
+.a2hs { position: fixed; z-index: 95; inset-inline: 12px; bottom: calc(14px + env(safe-area-inset-bottom)); display: grid; grid-template-columns: 1fr auto; gap: 4px 10px;
+  padding: 14px 16px; border-radius: 16px; background: #222327; border: 1px solid rgba(214, 180, 106, .35); color: #f6f2e8; box-shadow: 0 16px 40px rgba(0, 0, 0, .5); }
+.a2hs b { color: #e9d3a0; font-size: 15px; }
+.a2hs span { grid-column: 1; font-size: 13.5px; line-height: 1.6; color: #cfc8b8; }
+.a2hs svg { width: 18px; height: 18px; vertical-align: -3px; fill: none; stroke: #e9d3a0; stroke-width: 2; }
+.a2hs button { grid-row: 1 / span 2; grid-column: 2; align-self: start; border: 0; background: none; color: #bdb6a6; font-size: 22px; width: 34px; height: 34px; }
