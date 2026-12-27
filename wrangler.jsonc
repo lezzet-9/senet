@@ -1,0 +1,7 @@
+{
+  // SENET server for iPhone / iPad (Cloudflare Worker)
+  "name": "senet",
+  "main": "worker/senet-worker.js",
+  "compatibility_date": "2025-06-01",
+  "workers_dev": true
+}
