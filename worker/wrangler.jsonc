@@ -1,6 +1,6 @@
 {
   // SENET relay for iPhone / iPad
-  "name": "senet",
+  "name": "senet-app",
   "main": "senet-worker.js",
   "compatibility_date": "2025-06-01",
   "workers_dev": true
